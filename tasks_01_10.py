@@ -37,4 +37,9 @@ def clean_sum(amounts):
 
 assert clean_sum(['100', '250.5', 'abc', '', '49.5']) == (400.0, 2)
 
-help(is_number)
+#Task 5
+def to_tiyn(amount):
+    return round(amount * 100)
+
+assert to_tiyn(19.99) == 1999
+assert to_tiyn(0.1 + 0.2) == 30
