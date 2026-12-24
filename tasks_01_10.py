@@ -15,7 +15,6 @@ for x in [5, 5.0, "5", True, None, [5], (5,), {5}, {"a": 5}, 7 / 7, 7 // 7]:
     print(repr(x), type(x).__name__)
 
 #Task 3
-
 def is_number(s):
     try: 
         float(s)
@@ -25,3 +24,17 @@ def is_number(s):
 
 assert is_number("12.5") and is_number("-3") and is_number("1e3")
 assert not is_number("abc") and not is_number("")
+
+#Task 4
+def clean_sum(amounts):
+    total = 0.0
+    count = 0
+    for num in amounts:
+        if is_number(num):
+            total += float(num)
+        else: count+=1
+    return(total, count)
+
+assert clean_sum(['100', '250.5', 'abc', '', '49.5']) == (400.0, 2)
+
+help(is_number)
