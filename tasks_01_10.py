@@ -43,3 +43,13 @@ def to_tiyn(amount):
 
 assert to_tiyn(19.99) == 1999
 assert to_tiyn(0.1 + 0.2) == 30
+
+#Task 6
+
+def daily_returns(prices):
+    profit=[]
+    for i in range(1, len(prices)):
+        profit.append((prices[i]-prices[i-1])/prices[i-1])
+    return profit
+
+assert daily_returns([100,110,99]) == [0.1, -0.1]
