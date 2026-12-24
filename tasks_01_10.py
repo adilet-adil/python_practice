@@ -13,3 +13,15 @@ assert to_float(" 3,75 ") == 3.75
 #Task 2
 for x in [5, 5.0, "5", True, None, [5], (5,), {5}, {"a": 5}, 7 / 7, 7 // 7]:
     print(repr(x), type(x).__name__)
+
+#Task 3
+
+def is_number(s):
+    try: 
+        float(s)
+        return True
+    except ValueError:
+        return False
+
+assert is_number("12.5") and is_number("-3") and is_number("1e3")
+assert not is_number("abc") and not is_number("")
