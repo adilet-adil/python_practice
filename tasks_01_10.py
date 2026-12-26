@@ -45,7 +45,6 @@ assert to_tiyn(19.99) == 1999
 assert to_tiyn(0.1 + 0.2) == 30
 
 #Task 6
-
 def daily_returns(prices):
     profit=[]
     for i in range(1, len(prices)):
